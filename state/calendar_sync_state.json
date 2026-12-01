@@ -933,10 +933,10 @@
     },
     "rkevf788evolqnaqb7j8dttavg@group.calendar.google.com::cdij0dpm6os66b9pcoojib9kc4s6abb16hh3cb9i6hj38ob66li32c1l70": {
       "destination_event_id": "9gguh8dqn5ddgqg5mrbh12snos",
-      "last_synced_at": "2026-11-30T20:01:14.400168Z",
+      "last_synced_at": "2026-12-01T09:18:50.012487Z",
       "source_calendar_id": "rkevf788evolqnaqb7j8dttavg@group.calendar.google.com",
       "source_event_id": "cdij0dpm6os66b9pcoojib9kc4s6abb16hh3cb9i6hj38ob66li32c1l70",
-      "source_updated": "2026-11-30T18:01:06.923Z"
+      "source_updated": "2026-11-30T22:07:47.739Z"
     },
     "rkevf788evolqnaqb7j8dttavg@group.calendar.google.com::cphm2c9g74ojeb9p6kqm8b9kcdgj6bb26dhj0b9l61im2p9l75h6cdhgcg": {
       "destination_event_id": "sgt6n1qblic54ajhjb9g5ivgks",
@@ -951,6 +951,13 @@
       "source_calendar_id": "t2j9vcpoli91rfo25evb9vnpj8@group.calendar.google.com",
       "source_event_id": "64o3ie1hchi64bb1cgrj8b9k70sjcbb16ks3gb9l74o34ohpcor36d9k6c",
       "source_updated": "2026-07-26T10:03:44.053Z"
+    },
+    "t2j9vcpoli91rfo25evb9vnpj8@group.calendar.google.com::6di6achkcgo36bb46ssj4b9kcopj8bb26ti36bb66spjaor2c9j32ob470": {
+      "destination_event_id": "68teridge7hmpka92lqmfh6cbg",
+      "last_synced_at": "2026-12-01T09:18:51.873847Z",
+      "source_calendar_id": "t2j9vcpoli91rfo25evb9vnpj8@group.calendar.google.com",
+      "source_event_id": "6di6achkcgo36bb46ssj4b9kcopj8bb26ti36bb66spjaor2c9j32ob470",
+      "source_updated": "2026-12-01T09:01:14.989Z"
     },
     "t2j9vcpoli91rfo25evb9vnpj8@group.calendar.google.com::6dj6aeb6coo64bb16ph3eb9kcgqm4bb271hjab9gc8o30pb460r6acr674": {
       "destination_event_id": "547spjsjd01eg17em2eobbtthg",
