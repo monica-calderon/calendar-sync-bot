@@ -245,6 +245,13 @@
       "source_event_id": "6sojaoph6oo68b9g60r3eb9k74pm6b9p6th3gbb474oj8dhm6ph64c1n68",
       "source_updated": "2026-09-09T10:57:23.468Z"
     },
+    "8es10mq2n0121g5o1ug9h3ed0g@group.calendar.google.com::6somccr3corj8bb161hj8b9k6gpm8bb26sqm4b9o64s64cpn6li6ap1k60": {
+      "destination_event_id": "9k0hjel65vf7iraajbakreamns",
+      "last_synced_at": "2026-12-17T01:20:58.974672Z",
+      "source_calendar_id": "8es10mq2n0121g5o1ug9h3ed0g@group.calendar.google.com",
+      "source_event_id": "6somccr3corj8bb161hj8b9k6gpm8bb26sqm4b9o64s64cpn6li6ap1k60",
+      "source_updated": "2026-12-16T21:51:54.821Z"
+    },
     "8es10mq2n0121g5o1ug9h3ed0g@group.calendar.google.com::6tgjaoj371ijabb16gq64b9k60omcbb26pj30b9l61im4e1i6kq38ohncc": {
       "destination_event_id": "h865ijr590r1690lvb9tq6bckg",
       "last_synced_at": "2026-06-15T14:28:22.181498Z",
@@ -776,6 +783,13 @@
       "source_calendar_id": "primary",
       "source_event_id": "68q6cphlcco3ebb3cco6cb9k75j34bb1corm2bb175hm6pb26opm2p1jc4_20270309",
       "source_updated": "2025-03-05T09:03:42.598Z"
+    },
+    "primary::6co3ge9ocoo6cbb66ks64b9k61i62bb26spm4b9o6gq3ephk65hjap1l74_20270317": {
+      "destination_event_id": "4ehltjprci8ut3ioppm89gkalg",
+      "last_synced_at": "2026-12-17T01:20:52.980616Z",
+      "source_calendar_id": "primary",
+      "source_event_id": "6co3ge9ocoo6cbb66ks64b9k61i62bb26spm4b9o6gq3ephk65hjap1l74_20270317",
+      "source_updated": "2025-03-05T09:04:30.602Z"
     },
     "primary::6gqmcd9oc5gjab9j65j38b9k74om4bb164r32b9i75im2d1lccq6co9lc4_20270224": {
       "destination_event_id": "hdgeh67t22frvfi2a9uefl4dns",
