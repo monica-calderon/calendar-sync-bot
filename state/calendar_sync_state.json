@@ -798,6 +798,13 @@
       "source_event_id": "68q6cphlcco3ebb3cco6cb9k75j34bb1corm2bb175hm6pb26opm2p1jc4_20270309",
       "source_updated": "2025-03-05T09:03:42.598Z"
     },
+    "primary::68qm2dr16cpj8b9n61ij4b9k71gjeb9o6orm4b9l70q3adhkchh6cd1i68_20261220": {
+      "destination_event_id": "emclaff4kn31u1udue7q43ssdg",
+      "last_synced_at": "2026-12-20T14:10:27.074571Z",
+      "source_calendar_id": "primary",
+      "source_event_id": "68qm2dr16cpj8b9n61ij4b9k71gjeb9o6orm4b9l70q3adhkchh6cd1i68_20261220",
+      "source_updated": "2026-12-20T11:56:01.495Z"
+    },
     "primary::6co3ge9ocoo6cbb66ks64b9k61i62bb26spm4b9o6gq3ephk65hjap1l74_20270317": {
       "destination_event_id": "4ehltjprci8ut3ioppm89gkalg",
       "last_synced_at": "2026-12-17T01:20:52.980616Z",
@@ -989,10 +996,10 @@
     },
     "rkevf788evolqnaqb7j8dttavg@group.calendar.google.com::6sq62cpk68p3gb9n6hh66b9k64p6ab9o6oqjcb9k6grmac1jc5hj4chkc8": {
       "destination_event_id": "tvoqes6cir1f0et1l0odqmipsg",
-      "last_synced_at": "2026-12-19T13:55:58.232788Z",
+      "last_synced_at": "2026-12-20T14:10:32.332781Z",
       "source_calendar_id": "rkevf788evolqnaqb7j8dttavg@group.calendar.google.com",
       "source_event_id": "6sq62cpk68p3gb9n6hh66b9k64p6ab9o6oqjcb9k6grmac1jc5hj4chkc8",
-      "source_updated": "2026-12-19T13:36:30.513Z"
+      "source_updated": "2026-12-20T12:43:16.977Z"
     },
     "rkevf788evolqnaqb7j8dttavg@group.calendar.google.com::6tgmcdpo6kqj8bb4c8sm6b9k75gm4bb169j3gbb568rj2d1o6goj8chlc4": {
       "destination_event_id": "cunllq1st9piuma27emb4h52sc",
@@ -1028,6 +1035,13 @@
       "source_calendar_id": "rkevf788evolqnaqb7j8dttavg@group.calendar.google.com",
       "source_event_id": "75j66o9lclj3cb9j64oj2b9kc9gjibb165j3eb9pcgs36d1iccsmaoj36s",
       "source_updated": "2026-11-06T09:07:07.544Z"
+    },
+    "rkevf788evolqnaqb7j8dttavg@group.calendar.google.com::c8o3adj46dgj8bb46hhm8b9kcoqm6b9ocgqmab9h68rjcd9m6kpj6cb360": {
+      "destination_event_id": "e70cjon4egakmom6n48dj78srk",
+      "last_synced_at": "2026-12-20T14:10:31.725318Z",
+      "source_calendar_id": "rkevf788evolqnaqb7j8dttavg@group.calendar.google.com",
+      "source_event_id": "c8o3adj46dgj8bb46hhm8b9kcoqm6b9ocgqmab9h68rjcd9m6kpj6cb360",
+      "source_updated": "2026-12-20T11:53:59.575Z"
     },
     "rkevf788evolqnaqb7j8dttavg@group.calendar.google.com::c8r34c1j75h66b9kc4rm8b9k60s3ebb16tijgb9i6go3cd35c4q68cr3cc": {
       "destination_event_id": "6gbd0370j7jgt4keaie8n85mgc",
