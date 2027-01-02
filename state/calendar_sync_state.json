@@ -1071,6 +1071,13 @@
       "source_event_id": "6lj68cppclgm6b9i6ks66b9k6hgjgb9pckqmabb2ckrjadppc8oj2d3368",
       "source_updated": "2026-11-30T18:02:59.574Z"
     },
+    "rkevf788evolqnaqb7j8dttavg@group.calendar.google.com::6osm8cj66tgm6b9i6hj3cb9k74q32bb26li38bb5cdgmco9g6csj8opo6k": {
+      "destination_event_id": "jj71sj346ki681pi4lqvtp2jtc",
+      "last_synced_at": "2027-01-02T15:11:42.386071Z",
+      "source_calendar_id": "rkevf788evolqnaqb7j8dttavg@group.calendar.google.com",
+      "source_event_id": "6osm8cj66tgm6b9i6hj3cb9k74q32bb26li38bb5cdgmco9g6csj8opo6k",
+      "source_updated": "2027-01-02T12:58:45.433Z"
+    },
     "rkevf788evolqnaqb7j8dttavg@group.calendar.google.com::6soj0pb2ccq3abb3cph3cb9kcph68b9o6tj64b9lckrjidhm6opjcd9p60": {
       "destination_event_id": "klh6uj77knu2eb42e34oclibi0",
       "last_synced_at": "2026-11-16T18:08:04.268256Z",
